@@ -1,14 +1,5 @@
 # Farkha w Eish Restaurant Management System
 
-## Team Members
-
-> Replace the placeholders below with the exact team information before submission.
-
-- Team Member 1 – Student ID: __________
-- Team Member 2 – Student ID: __________
-- Team Member 3 – Student ID: __________
-- Team Member 4 – Student ID: __________
-- Team Member 5 – Student ID: __________
 
 ## 1. Introduction
 
